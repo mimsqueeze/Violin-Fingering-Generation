@@ -4,3 +4,9 @@
 /musicxml_output
 /archive
 __pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/

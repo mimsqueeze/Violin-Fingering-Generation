@@ -5,8 +5,12 @@ from music21 import stream, note, metadata, tempo, instrument, articulations, me
 from pathlib import Path
 import torch
 import datetime
-from my_model import *
-from lora_finetune import *
+from my_model import ViolinFingeringTransformer
+from lora_finetune import (
+    LoRALayer,
+    LoRALinear,
+    PrefixViolinFingeringTransformer,
+)
 
 timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 

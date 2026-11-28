@@ -3,8 +3,10 @@ import pandas as pd
 import numpy as np
 
 dataset_dir = './TNUA_violin_fingering_dataset'  # adjust if needed
-output_file = './position_statistics.txt'
-labels_file = './piece_labels.csv'
+analysis_dir = './analysis'
+os.makedirs(analysis_dir, exist_ok=True)
+output_file = os.path.join(analysis_dir, 'position_statistics.txt')
+labels_file = os.path.join(analysis_dir, 'piece_labels.csv')
 
 files = [f for f in os.listdir(dataset_dir) if f.endswith('.csv')]
 

@@ -10,7 +10,6 @@ import datetime
 from my_model import ViolinFingeringTransformer
 from sklearn.metrics import precision_recall_fscore_support
 from torch.utils.data import Dataset, DataLoader
-from my_model import *
 
 timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 
@@ -781,7 +780,7 @@ def main():
                         help='Path to base model checkpoint')
     parser.add_argument('--dataset-dir', type=str, default='./TNUA_violin_fingering_dataset',
                         help='Directory containing CSV files')
-    parser.add_argument('--labels-path', type=str, default='./piece_labels.csv',
+    parser.add_argument('--labels-path', type=str, default='./analysis/piece_labels.csv',
                         help='Path to piece labels CSV file')
     parser.add_argument('--save-dir', type=str, default='./lora_prefix_models',
                         help='Directory to save LoRA fine-tuned models')
